@@ -33,6 +33,7 @@
 | `update_at`  | datetime  | not null                      |   |   |
 
 `Like Table`
+
 | Column_Name  | Data Type | Details                       |   |   |
 |--------------|-----------|-------------------------------|---|---|
 | `id`         | integer   | not null, primary key, unique |   |   |
@@ -43,6 +44,7 @@
 
 
 `Reblog Table`
+
 | Column_Name    | Data Type | Details                       |   |   |
 |----------------|-----------|-------------------------------|---|---|
 | `id`           | integer   | not null, primary key, unique |   |   |
