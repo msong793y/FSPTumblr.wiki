@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     post: {
@@ -77,3 +78,4 @@
   },
   session: { currentUserId: 25 }
 }
+```
