@@ -20,6 +20,8 @@
 | `hashtags`   | string    |                               |   |   |
 | `created_at` | datetime  | not null                      |   |   |
 | `update_at`  | datetime  | not null                      |   |   |
+| `private`    | boolean   | not null, default false       |   |   |
+
 
 `Comment Table`
 
@@ -31,6 +33,7 @@
 | `post_id`    | integer   | not null, foreign Key,indexed |   |   |
 | `created_at` | datetime  | not null                      |   |   |
 | `update_at`  | datetime  | not null                      |   |   |
+
 
 `Like Table`
 
