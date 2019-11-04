@@ -1,3 +1,5 @@
+### This is a media sharing app where users can share and view online media.
+
 
 ## 1. Hosting on Heroku/Set Up 
 ## 2. Read Me -Documentation
