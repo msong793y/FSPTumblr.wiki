@@ -1,9 +1,11 @@
+read me/ search
+
 ## 1. Hosting on Heroku/Set Up (1 Day)
 ## 2. New Account creation (2 Days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating chirps & likes)
-## 3. User Create Post ( 3 Days)
+## 3. User Create Post ( 3 Days) -CRUD
 * Logged in users can create post
 * Users can view a list post
 * Logged in users can edit existing post
