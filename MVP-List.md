@@ -13,7 +13,6 @@
 * User can comment on other people's post
 ## 5. Dashboard  (2 Days)
 * Users have a private dashboard of other user's post
-* Users have a public profile of their own chirps
 
 
 Bonus: User can search content.
