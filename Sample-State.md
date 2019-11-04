@@ -7,14 +7,14 @@
         body: "umblrs",
         authorId: 11,
         private: false,
-        hashtags: "#sup",
+        hashtags: "sup",
       },
       2: {
         id: 2,
         body: "what",
         authorId: 25,
         private: false,
-        hashtags: "#yo",
+        hashtags: "good moring",
 
       },
       3: {
