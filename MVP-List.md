@@ -1,5 +1,5 @@
 
-## 1. Hosting on Heroku/Set Up (1 Day)
+## 1. Hosting on Heroku/Set Up 
 ## 2. Read Me -Documentation
 ## 3. New Account creation (2 Days)
 * Users can sign up, sign in, log out
@@ -15,7 +15,7 @@
 * User can comment on other people's post
 ## 6. Dashboard  (2 Days)
 * Users have a private dashboard of other user's post
-## 7. Search Feature
+## 7. Search Feature (1 Day)
 * User able to search content by tags.
 
 
