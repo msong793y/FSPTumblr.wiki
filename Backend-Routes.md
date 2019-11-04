@@ -24,8 +24,8 @@
 
 `likes`
 
--   `POST /api/post/:post_id/likes`  - like a chirp
--   `DELETE /api/post/:post_id/likes`  - unlike a chirp
+-   `POST /api/post/:post_id/likes`  - like a post
+-   `DELETE /api/post/:post_id/likes`  - unlike a post
 
 `Comments`
 
