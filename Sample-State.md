@@ -29,11 +29,11 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
+        username: "friend1",
       },
       25: {
         id: 25,
-        username: "blue_toucan",
+        username: "hithere",
       }
     },
     likes: {
