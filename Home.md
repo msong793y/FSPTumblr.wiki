@@ -1,6 +1,6 @@
 Welcome to the FSPTumblr wiki!
 
-[App Link](dummy)
+[App Link](https://fspdumblr.herokuapp.com/)
 
 
 * [Backend Routes](https://github.com/msong793y/FSPTumblr/wiki/Backend-Routes)
